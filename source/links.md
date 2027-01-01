@@ -7,6 +7,14 @@ date: 2026-08-20T20:21:12
 
 <div
   class="friend-link"
+  data-avatar="/images/friends/chrono.avif"
+  data-href="https://chrono.sarl/"
+  data-title="Chrono Drfit"
+  data-description="Face the Sin, Save the E.G.O."
+></div>
+
+<div
+  class="friend-link"
   data-avatar="/images/friends/starryreverie.avif"
   data-href="https://blog.starryreverie.cc/"
   data-title="StarryReverie 星缀夜空"
